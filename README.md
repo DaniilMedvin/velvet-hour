@@ -22,4 +22,4 @@ A landing page for a fictional small beauty salon in Kyiv: hair, nails and face 
 
 <img src="docs/images/mobile.webp" alt="First screen on a phone" width="260">
 
-This is a demo: the salon, masters, address and prices are made up, and the form sends nothing. Photos are from Unsplash. The site is in Russian.
+This is a demo: the salon, masters, address and prices are made up, and the form sends nothing. The site is in Russian.
